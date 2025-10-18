@@ -1,0 +1,6 @@
+@BattleShip.WebAPI_HostAddress = http://localhost:5073
+
+GET {{BattleShip.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
